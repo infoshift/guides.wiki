@@ -9,10 +9,10 @@
 
 Fields (or data properties) should be individually identified. The properties of a user for example are:
 
-* first_name
-* last_name
-* username
-* created_at
+* `first_name`
+* `last_name`
+* `username`
+* `created_at`
 
 ### 2) Define the schema of the object you want to persist.
 
