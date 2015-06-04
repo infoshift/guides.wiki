@@ -1,4 +1,4 @@
-## Ingridients
+## Ingredients
 
 
 * [SQLAlchemy](http://www.sqlalchemy.org/)
