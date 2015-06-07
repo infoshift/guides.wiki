@@ -15,3 +15,5 @@ Congrats! You now have a project to work on. Let's "almost" turn it into a reali
 * If you're not familiar with any of the tools mentioned in the [Tools of the Trade](https://github.com/infoshift/guides/wiki/Tools-of-the-Trade), then awesome. More things to learn. :+1:
 * Aside from the tools in the [Tools of the Trade](https://github.com/infoshift/guides/wiki/Tools-of-the-Trade), use this as an opportunity to explore cool and new technologies. Right now, you don't have to worry about "what's gonna happen to production".
 * Start playing around with these tools. You cannot say a tools is hard to use until you've really played with it.
+
+Let's start executing: [Part Three](https://github.com/infoshift/guides/wiki/Developer-Bootcamp-(Part-Three))
