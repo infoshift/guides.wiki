@@ -11,7 +11,7 @@ Congrats! You now have a project to work on. Let's "almost" turn it into a reali
 ## Guidelines
 
 * You have to use all of the tools mentioned in the [Tools of the Trade](https://github.com/infoshift/guides/wiki/Tools-of-the-Trade).
-* Use this guideline in planning out your application features. [Guidelines on Planning Your Software](https://github.com/infoshift/guides/wiki/Your-Fate)
+* Use this guideline in planning out your application features. [Project Development Guidelines](https://github.com/infoshift/guides/wiki/Your-Fate)
 
 ## Advice
 * If you're not familiar with any of the tools mentioned in the [Tools of the Trade](https://github.com/infoshift/guides/wiki/Tools-of-the-Trade), then awesome. More things to learn. :+1:
