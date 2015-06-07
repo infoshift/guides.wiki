@@ -4,7 +4,7 @@ Here are the tools we use.
 
 ## Programming Language (Python)
 
-We use Python. :smile:. Python is an intuitive language once you get a hang of it. It's also easy to learn.
+We use Python. Python is an intuitive language once you get a hang of it. It's also easy to learn.
 
 ![xkcd python](http://imgs.xkcd.com/comics/python.png)
 
