@@ -6,6 +6,8 @@ Here are the tools we use.
 
 We use Python. :smile:. Python is an intuitive language once you get a hang of it. It's also easy to learn.
 
+![xkcd python](http://imgs.xkcd.com/comics/python.png)
+
 ### Learning
 
 * If you have zero programming experience, I suggest that you go through [Learn Python the Hard Way](http://learnpythonthehardway.org/book/intro.html). This is a free if you read it from the web (PDF and other formats are paid though).
@@ -25,6 +27,8 @@ We use Python. :smile:. Python is an intuitive language once you get a hang of i
 ## Source Code Management (Git)
 
 We use git and nothing else at the moment. Here's an article on how we use git: [Guidelines on Maintaining Project Repositories](https://github.com/infoshift/guides/wiki/Your-Fate)
+
+![xkcd git](http://imgs.xkcd.com/comics/git_commit.png)
 
 ### Learning
 
