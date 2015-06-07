@@ -16,4 +16,4 @@ And another one:
 
 > Although I got fired, I've become a better person. Now, I'm doing really cool stuff. - Jeffrey
 
-Let's get it on!
+Let's get it on! [Proceed to Part One](https://github.com/infoshift/guides/wiki/Developer-Bootcamp-(Part-One))
