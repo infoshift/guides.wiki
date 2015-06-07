@@ -1,6 +1,6 @@
 # Part Two: Really Taking Action
 
-Congrats! You now have a "feasible idea". Let's turn it into a reality! :+1:
+Congrats! You now have a project to work on. Let's "almost" turn it into a reality! :+1:
 
 ## Actions
 
@@ -9,7 +9,7 @@ Congrats! You now have a "feasible idea". Let's turn it into a reality! :+1:
 
 ## Guidelines
 
-* You have to use as much of the tools mentioned in the [Tools of the Trade](https://github.com/infoshift/guides/wiki/Tools-of-the-Trade). 
+* You have to use as much of the tools mentioned in the [Tools of the Trade](https://github.com/infoshift/guides/wiki/Tools-of-the-Trade).
 
 ## Advice
 * If you're not familiar with any of the tools mentioned in the [Tools of the Trade](https://github.com/infoshift/guides/wiki/Tools-of-the-Trade), then awesome. More things to learn. :+1:
