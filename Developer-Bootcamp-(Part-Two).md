@@ -6,6 +6,7 @@ Congrats! You now have a project to work on. Let's "almost" turn it into a reali
 
 - [ ] Find a mentor who will guide you through this process.
 - [ ] Pick tools (and technologies) you would use to build your startup/software idea.
+- [ ] Chunk your application into features.
 
 ## Guidelines
 
