@@ -4,7 +4,7 @@ Here are the tools we use.
 
 ## Programming Language (Python)
 
-Yes! We use Python. :smile:. Python is an intuitive language once you get a hang of it. It's also easy to learn.
+We use Python. :smile:. Python is an intuitive language once you get a hang of it. It's also easy to learn.
 
 ### Learning
 
