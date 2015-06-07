@@ -11,3 +11,5 @@ You can browse through the wiki articles and look for the closest match. Copy th
 ## Writing the Article
 
 Your thirst for knowledge has brought you here (and fate). Read articles about what you are trying to look for and do your best in your knowledge, strength, and spirit to write this topic with fun and humor.
+
+[Here are some guidelines you can use to write your article](https://github.com/infoshift/guides/wiki/Your-Fate)
