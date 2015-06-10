@@ -4,7 +4,15 @@
 
 Running `app.run` on servers is slow. It uses only a single thread and doesn't do any multiplexing. To improve performance, we're going to use gevent.
 
-## Gevent
+## Installing Gevent
+
+Installation is easy.
+
+```bash
+$ pip install gevent
+```
+
+## Setting-up Gevent
 
 ```python
 # server.py
