@@ -29,7 +29,7 @@ After installing Docker, you may want to install Docker-Compose to run more comp
 
      curl -L https://github.com/docker/compose/releases/download/1.2.0/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
 
-And then ` chmod +x /usr/local/bin/docker-compos `
+And then ` chmod +x /usr/local/bin/docker-compose `
 
 ---
 Again, you can check out if it successfully installed by typing
